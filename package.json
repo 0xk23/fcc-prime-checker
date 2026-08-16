@@ -1,0 +1,18 @@
+{
+  "name": "prime-checker",
+  "version": "1.0.0",
+  "description": "A simple module to check wheter a number is prime",
+  "keywords": [
+    "prime",
+    "number",
+    "math",
+    "prime-checker"
+  ],
+  "license": "ISC",
+  "author": "mounalisa",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
